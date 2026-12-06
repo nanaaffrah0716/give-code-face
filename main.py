@@ -3,7 +3,7 @@ amount = float(input("Enter transfer amount: GH₵"))
 if amount <= 0:
     print("Invalid amount")
 
-elif amount <= 1000:
+elif amount > 0 and amount <= 1000:
     fee = amount * 0.01
     total = amount + fee
 
